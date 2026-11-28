@@ -23,7 +23,7 @@ body {
   -webkit-font-smoothing: antialiased;
   font-variant-numeric: lining-nums;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); }
 a:hover { color: var(--accent-dark); }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
